@@ -1,0 +1,71 @@
+### REGISTER USER
+POST http://localhost:9090/register HTTP/1.1
+Content-Type: application/json
+
+{
+  "username": "imdigitalsameer",
+  "password": "a",
+  "email": "imdigitalsameer@gmail.com",
+  "name": "Sameer Ranjan"
+}
+
+### LOGIN USER
+POST http://localhost:9090/login HTTP/1.1
+Content-Type: application/json
+
+{
+  "email": "imdigitalsameer@gmail.com",
+  "password": "a"
+}
+
+### GET POSTS
+# Corrected: Changed /get_posts to /posts
+GET http://localhost:9090/posts HTTP/1.1
+
+### ADD COMMENT
+POST http://localhost:9090/comment HTTP/1.1
+Content-Type: application/json
+
+{
+  "post_id": "65f097c1126fdc54e52646e5",
+  "comment_text": "This is a comment",
+  "token": "5ecdefc299d22e8a389850f958871dd2feb27c691369439a27e5ddfed71eadc0"
+}
+
+### GET COMMENT
+# Corrected: Changed /get_comment to /get_comments
+GET http://localhost:9090/get_comments?post_id=65f097c1126fdc54e52646e5 HTTP/1.1
+
+### INCREMENT LIKE
+# Corrected: Matches the updated route string
+POST http://localhost:9090/increment_post_like HTTP/1.1
+Content-Type: application/json
+
+{
+  "post_id": "65f097c1126fdc54e52646e5"
+}
+
+### GET USER AND PROFILE 
+POST http://localhost:9090/get_user_and_profile HTTP/1.1
+Content-Type: application/json
+
+{
+  "token": "91256db1e570f79f9b099dda23731aed93cb32ef1839eeb4cbbfec2e3e0ab55a"
+}
+
+### UPDATE PROFILE DATA
+POST http://localhost:9090/update_profile_data HTTP/1.1
+Content-Type: application/json
+
+{
+  "token": "724b24dc43635f3659bbb97c23f4f912aaeb6b8f53c0bce60046c922dd2c4fb5",
+  "bio": "Software Engineer", 
+  "currentPosition": "Full Stack Developer",
+  "pastWork": [
+    {
+      "company": "Microsoft",
+      "role": "Intern",
+      "years": "2"
+    }
+  ]
+}

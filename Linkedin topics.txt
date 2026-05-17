@@ -1,0 +1,49 @@
+Introduction to Project and Overview
+Introduction to NextJS, SSR and SSG
+Setting up the Project
+Creating Models for Mongoose
+Registration & Setting up  the Routes
+Testing with HTTP & Login
+Setting up Multer and Updating Profile Picture
+Updating and Getting User Profile
+Exploring PDF Download option
+Implementing the Download profile Function
+Connection Request Functionality
+Using Multer to Implement Post Functionality
+Delete flag concept and Implementing the getAllPost Functionality
+Implementing CRUD Functionality for Comments on posts
+Start with Frontend, Redux, BundlePh...
+Setting Up Config for API Connection
+Setting Up Redux and Authentication
+Designing the Home / Landing Page
+Understanding Styling system in Rea...
+Implementing Landing Page UI
+Creating the Authentication Component ... 
+Connecting the Auth with Backend
+Creating the Dashboard - Posts Reducer
+Connecting Dashboard Component with ...
+Pure CSS Techniques - Creating layout ...
+Styling UI for Getting All Posts in the Da..
+Integrating the backend - Getting and Po...
+Creating the post feed functionality
+Fetching posts from API and Showing it i...
+
+Implenting Post Options - Share Functionality
+.............................................
+Comment Functionality UI
+Implementing Comment Get and Post Functionality
+Creating the Discover users functionality
+Navigating to a particular User Profile us...
+Creating the User Profile page
+Creating the User Profile page - 2
+Creating the Connection Functionality - ...
+Implementing User Work History on Prof...
+Creating resume download functionality
+Seeing My Connection Request and Acc...
+Creating the Profile page Skeleton
+Profile Page Update Functionality
+Adding the Add work Functionality with ...
+Finishing the App with Responsiveness -...
+Deploying our LinkedIn Clone
+
+

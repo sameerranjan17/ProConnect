@@ -1,0 +1,97 @@
+.scrollComponent{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+
+
+.createPostContainer{
+    display: flex;
+    height: 10svh;
+    justify-content: center;
+    width: 100%;
+    padding-inline: 0.8rem;
+    gap: 1.3rem;
+    position: relative;
+    align-items: center;
+    background: rgb(255,246,246);
+    border-radius: 20px;
+}
+
+.wrapper{
+    display: flex;
+    flex-direction: column;
+    gap: 1.3rem;
+}
+
+
+
+
+.uploadButton{
+    position: absolute;
+    right: 0;
+    bottom: -30%;
+    background:  rgb(24, 24, 152);
+    color: white;
+    border-radius: 10px;
+    padding-inline: 1.2rem ;
+    padding-block: 0.8rem;
+    cursor: pointer;
+
+
+}
+
+.userProfile{
+    border-radius: 100%;
+    height: 60%;
+    width: fit-content;
+}
+
+.createPostContainer > textarea {
+    width: 100%;
+}
+
+.Fab{
+    background: rgb(0, 59,130);
+    border-radius: 100%;
+    justify-content: center;
+    display: flex;
+}
+
+.Fab > svg {
+    width: fit-content;
+    height: 40px;
+    
+}
+
+
+.textAreaOfContent{
+    width: 80%;
+    height: 70%;
+    border: none;
+    border: 1px solid silver;
+    border-radius: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-inline: 1.5rem;
+    padding-block: 0.8rem;
+    outline: none;
+}
+
+.singleCard{
+    width: 100%;
+    border-radius: 10px 10px 0px 0px;
+}
+
+.singleCard__profileContainer{
+    display: flex;
+    align-items: flex-start;
+    gap: 1.2rem;
+    padding: 1.2rem;
+    padding-right: 3.4rem;
+}
+
+.singleCard__profileContainer > img {
+    width: 10%;
+    border-radius: 50%;
+}
