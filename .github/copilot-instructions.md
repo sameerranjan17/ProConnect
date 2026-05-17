@@ -1,48 +1,88 @@
-# LinkedIn Clone - AI Agent Instructions
+LinkedIn Clone - AI Agent Instructions
+Project Overview
 
-## Project Overview
-This is a MERN stack LinkedIn clone with separate `frontend/` (Next.js) and `backend/` (Node.js/Express) directories. The project implements social networking features including user authentication, profiles, posts, connections, and file uploads.
+This is a MERN stack LinkedIn clone with separate frontend/ (React.js) and backend/ (Node.js/Express) directories. The project implements social networking features including user authentication, profiles, posts, connections, and file uploads.
+Architecture
 
-## Architecture
-- **Frontend**: Next.js 15.5.0 with Pages Router, React 19.1.0
-- **Backend**: Node.js with Express and Mongoose (currently minimal setup)
-- **Database**: MongoDB Atlas (connection string in root `.env`)
-- **File Uploads**: Multer for profile pictures and post media
+    Frontend: React.js (built with Vite or Create React App), utilizing React Router DOM for client-side navigation.
 
-## Key Directories
-- `frontend/src/pages/` - Next.js pages and API routes
-- `backend/` - Express server (to be implemented)
-- Root `.env` - Contains MongoDB connection string
+    Backend: Node.js with Express and Mongoose.
 
-## Development Workflows
-- **Frontend**: `cd frontend && npm run dev` (starts on http://localhost:3000)
-- **Backend**: Not yet implemented - will need `npm install` and server setup
-- **Database**: Uses Mongoose models for user profiles, posts, connections
+    Database: MongoDB Atlas (connection string in root .env).
 
-## Code Patterns
-- **API Routes**: Use Next.js API routes in `frontend/src/pages/api/` for initial development
-- **Models**: Create Mongoose schemas in `backend/models/` for User, Post, Connection entities
-- **Authentication**: Implement JWT-based auth with registration/login endpoints
-- **File Handling**: Use Multer middleware for profile picture uploads to `/api/upload`
-- **Profile Management**: GET/PUT endpoints for user profiles with picture updates
+    File Uploads: Multer middleware configured on the Express backend for handling profile pictures and post media.
 
-## Implementation Priorities
-1. Set up Express server in `backend/` with basic middleware
-2. Create Mongoose models for core entities (User, Post, Connection)
-3. Implement authentication routes (register, login, JWT verification)
-4. Build profile CRUD operations with Multer file uploads
-5. Add connection request functionality
-6. Implement post creation with media uploads
+Key Directories
 
-## Environment Setup
-- MongoDB connection: `mongodb+srv://[credentials]@apnaproconnect.qv3rmgp.mongodb.net/`
-- Install backend dependencies: `express`, `mongoose`, `multer`, `jsonwebtoken`, `bcryptjs`
-- Frontend dependencies are already configured
+    frontend/src/ - React components, hooks, contexts, and views/pages.
 
-## Common Patterns
-- Use async/await for database operations
-- Implement error handling middleware for API routes
-- Store uploaded files in `public/uploads/` directory
-- Use environment variables for sensitive data (already set up in `.env`)
+    backend/ - Express server entry point (server.js or app.js).
 
-Reference `Linkedin topics.txt` for feature roadmap and implementation order.
+    backend/models/ - Mongoose schemas for data models.
+
+    backend/routes/ - Express routing for handling endpoints.
+
+    backend/public/uploads/ - Target storage folder for uploaded static media files.
+
+    Root .env - Contains global configurations, including the MongoDB connection string.
+
+Development Workflows
+
+    Frontend: cd frontend && npm run dev (or npm start, depending on your build tool).
+
+    Backend: cd backend && npm run dev (configured to use nodemon for auto-restarts).
+
+    Database: Clean separate connection using Mongoose inside the backend server initialization.
+
+Code Patterns
+
+    API Requests: The frontend uses axios or native fetch to make asymmetric HTTP requests directly to the backend URL (e.g., http://localhost:5000/api/...).
+
+    Routing:
+
+        Frontend: Standard client-side routing via react-router-dom.
+
+        Backend: RESTful API route endpoints managed via express.Router().
+
+    Models: Create Mongoose schemas in backend/models/ for User, Post, and Connection entities.
+
+    Authentication: Cross-origin, JWT-based state authentication with secure registration, login, and token verification middleware on the server.
+
+    File Handling: Multer middleware processes files entirely on the backend, storing them locally in backend/public/uploads/ and exposing them as static files via:
+    JavaScript
+
+    app.use('/uploads', express.static('public/uploads'));
+
+Implementation Priorities
+
+    Initialize the Node project inside backend/, set up the Express server, and configure CORS to allow requests from your React frontend.
+
+    Create Mongoose models for core entities (User, Post, Connection).
+
+    Implement authentication routes (register, login, JWT issuance and verification middleware).
+
+    Build profile CRUD operations on the backend integrated with Multer for picture uploads.
+
+    Add connection request/accept handling functionality.
+
+    Implement post creation routes with media processing capability.
+
+Environment Setup
+
+    MongoDB connection: mongodb+srv://[credentials]@apnaproconnect.qv3rmgp.mongodb.net/
+
+    Backend Core Dependencies: express, mongoose, multer, jsonwebtoken, bcryptjs, cors, dotenv
+
+    Frontend Core Dependencies: react, react-dom, react-router-dom, axios
+
+Common Patterns
+
+    Use async/await blocks with try/catch for database operations.
+
+    Implement global central error-handling middleware for Express API routes.
+
+    Store uploaded files in the server's filesystem and save the relative path reference string in the database.
+
+    Use environment variables for sensitive server configs (kept locally inside .env files and never committed to version control).
+
+    Reference Linkedin topics.txt for the overarching feature roadmap and implementation milestones.
